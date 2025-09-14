@@ -1,0 +1,182 @@
+@import url('reset.css');
+
+/* Inicio da edição do banner  */
+
+.banner {
+    background-image: linear-gradient(rgba(0, 0, 0, .6), rgba(49, 168, 221, .2), rgba(0, 0, 0, .6)), url('./assets/image2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+    padding-top: 60px;
+    border-bottom: 1px solid #33A8DB80;
+}
+
+.banner .bannerconteudo {
+  color: white;
+  width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.banner h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: transparent;
+    background: -webkit-linear-gradient(#33A8DB, #1472B7);
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+.banner p {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.banner .bannerlogo {
+    margin: auto;
+}
+
+.banner button{
+    color: #1472B7;
+    font-size: 1rem;
+    font-weight: 600;
+    border: 1.5px solid #1472B7;
+    background-color: transparent;
+    padding: 20px;
+}
+
+.banner button:hover{
+    color: rgb(77, 230, 17);
+    border: 1.5px solid rgb(77, 230, 17);
+}
+
+/* fim da edição do banner  */
+
+/* Inicio da edição do corpo */
+
+.corpo .lista {
+    padding: 35px;
+    text-align: center;
+    color: white;
+}
+
+.corpo .lista h1 {
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: transparent;
+    background: -webkit-linear-gradient(#33A8DB, #1472B7);
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+.corpo .lista p {
+    padding: 20px;
+    width: 750px;
+    margin: auto;
+}
+.corpo ul li {
+    border: 1.5px solid #1472B7;
+    color: white;
+    font-size: 0.9rem;
+    margin: auto;
+    width: 400px;
+    padding: 15px;
+    text-align: center;
+    list-style: none;
+    border-radius: 25px;
+}
+
+.corpo ul li {
+    background-color: rgba(87, 84, 84, 0.5);
+    box-shadow: inset 2px 2px 5px black;
+}
+
+.corpo ul li span {
+    color: #1472B7;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.corpo .womanimage {
+    background-image: url(./assets/woman-code.png);
+    background-attachment: fixed;
+    background-size:cover;
+    height: 600px;
+    border-bottom: 1px solid #33A8DB80;
+    border-top: 1px solid #33A8DB80;
+}
+.transforme {
+    text-align: right;
+    position: relative;
+    top: 125px;
+    left: 50px;
+    width: 50px;
+    height: 25px;
+    font-size: 75px;
+    color: aliceblue;
+    text-shadow: 1px 2px 3px rgb(0, 238, 255);
+}
+
+.corpo .desafiocode {
+    background-image: url(./assets/desafiocode.png);
+    background-size:auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 600px;
+    margin: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.corpo .desafio h1{
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: transparent;
+    background: -webkit-linear-gradient(#33A8DB, #1472B7);
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-align: center;
+}
+
+.corpo .desafio p{
+    color: white;
+    font-size: 1rem;
+    font-weight: 300;
+    text-align: center;
+    width: 750px;
+    margin: auto;
+    padding-bottom: 25px;
+}
+
+/* Fim da edição do corpo */
+
+/* Edição do rodapé */
+.rodape {
+    background-image: linear-gradient(rgba(0, 0, 0, .6), rgba(49, 168, 221, .2));
+    background-size: auto;
+    background-repeat: no-repeat;
+    height: 170px;
+    border-top: 1px solid #33A8DB80;
+    background-position: center;
+}
+
+.rodape img {
+    position: relative;
+    left: 750px;
+    top: 60px;
+}
+
+.rodape p {
+    position: relative;
+    top: 75px;
+    color: white;
+    margin: auto;
+    text-align: center;
+}
+
+.rodape p a {
+    text-decoration: none;
+    color: #1472B7;
+}
